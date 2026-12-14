@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Aelson 👋
 
-<!--
-**aelsonsamaral/aelsonsamaral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CEO da **[PayZu](https://www.payzu.com.br)** 💚 Soluções financeiras com tecnologia e inovação.
 
-Here are some ideas to get you started:
+Na PayZu a gente usa Pix, pagamentos digitais e Open Finance para simplificar a vida de quem empreende no Brasil: menos atrito nos pagamentos e mais valor para o pequeno empreendedor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 No que eu trabalho
+
+- 💸 Pagamentos e Pix
+- 🏦 Open Finance
+- 📱 Produtos financeiros para pequenos negócios e MEIs
+
+📍 São Paulo, Brasil
+
+### 📫 Onde me encontrar
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aelsonsamaral-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aelsonsamaral)
+[![Site](https://img.shields.io/badge/Site-payzu.com.br-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.payzu.com.br)
+[![E-mail](https://img.shields.io/badge/E--mail-aelson.amaral%40payzu.com.br-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aelson.amaral@payzu.com.br)
